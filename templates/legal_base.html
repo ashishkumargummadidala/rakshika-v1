@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %} - Rakshika</title>
+<link rel="stylesheet" href="/static/style.css">
+</head><body>
+<div id="app"><header><p class="brand"><a href="/" style="text-decoration:none">Rakshika</a></p></header>
+<main id="main" style="padding-bottom:48px">
+<p class="note small"><strong>Draft.</strong> Written to match what this software actually does. It has not been reviewed by a lawyer. The operator must complete the fields marked NOT SET and have it reviewed for the laws that apply to them.</p>
+{% block body %}{% endblock %}
+<h2>Operator</h2>
+<p>Name: {{ cfg.OPERATOR_NAME or "NOT SET (operator must configure OPERATOR_NAME)" }}<br>
+Contact: {{ cfg.SUPPORT_EMAIL or "NOT SET (operator must configure SUPPORT_EMAIL)" }}<br>
+Address: {{ cfg.OPERATOR_ADDRESS or "NOT SET (operator must configure OPERATOR_ADDRESS)" }}</p>
+<p><a href="/">Back to app</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
+</main></div></body></html>

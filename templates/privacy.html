@@ -1,0 +1,36 @@
+{% extends "legal_base.html" %}
+{% block title %}Privacy Policy{% endblock %}
+{% block body %}
+<h1>Privacy Policy</h1>
+<h2>What we store</h2>
+<ul>
+<li><strong>Account:</strong> your username and a salted hash of your password. No email address, real name or date of birth is collected.</li>
+<li><strong>Trusted contacts:</strong> the name, phone number and relationship you enter, up to 5. You must confirm each person agreed to be listed.</li>
+<li><strong>Alerts and timers:</strong> when you send an SOS or start a safety timer, the time and your location at that moment are stored, plus whether the message was delivered. A running timer's location is refreshed about once a minute while the app is open.</li>
+<li><strong>Reports:</strong> anything you type into the Log tab.</li>
+</ul>
+<h2>What we do not do</h2>
+<ul>
+<li>No continuous location history. Your location is read only while the app is open and is stored only for SOS alerts and running timers.</li>
+<li>No audio is recorded or uploaded. The loud-noise trigger measures volume on your phone and nothing else.</li>
+<li>No analytics, advertising, tracking scripts or third-party fonts. No marketing messages are sent.</li>
+</ul>
+<h2>Cookies and device storage</h2>
+<p>One cookie, <code>session</code>, keeps you signed in for up to 30 days. It is essential, so there is no consent banner. Your phone also keeps a copy of your contact list in local storage so SOS can offer your SMS app when you are offline. Signing out or deleting your account clears it.</p>
+<h2>Who receives data</h2>
+<ul>
+<li><strong>Your contacts</strong> receive your message, your username and a map link with your coordinates.</li>
+<li><strong>SMS provider:</strong> if the operator enabled automatic SMS, your contacts' phone numbers and the message text are sent to Twilio to deliver it. If not enabled, the server sends nothing.</li>
+<li><strong>Your phone's SMS app and carrier</strong> handle messages you send through the "Open SMS app" button.</li>
+<li>Map links open Google Maps only when someone taps them.</li>
+<li>Your browser may process geolocation, microphone and speech features under its own vendor's policy.</li>
+</ul>
+<h2>Retention and your rights</h2>
+<p>Data is kept until you delete it. In the Account tab you can download everything we hold about you, delete individual log entries and contacts, or delete your account. Account deletion removes all your rows from the database immediately. Backups made by the operator are not covered by this software; the operator should state their backup retention here: NOT SET.</p>
+<h2>Children</h2>
+<p>Rakshika is for adults. You must confirm you are 18 or older to register. We do not knowingly collect data from children.</p>
+<h2>Security</h2>
+<p>Passwords are hashed. Connections should be served over HTTPS (the operator's responsibility). No system is perfectly secure; this software has not had an independent security audit.</p>
+<h2>Applicable law and grievances</h2>
+<p>Legal basis, jurisdiction and any grievance officer details: NOT SET. The operator must complete these.</p>
+{% endblock %}
